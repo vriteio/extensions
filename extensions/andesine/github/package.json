@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@andesine/converters": "0.8.1",
-    "@andesine/extensions": "0.8.0",
+    "@andesine/extensions": "0.13.0",
     "@andesine/sdk": "0.8.0",
     "solid-js": "^1.9.18",
     "zod": "4.6.7"

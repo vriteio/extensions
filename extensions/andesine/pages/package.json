@@ -17,7 +17,7 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
-    "@andesine/extensions": "0.8.0",
+    "@andesine/extensions": "0.13.0",
     "@andesine/sdk": "0.8.0",
     "clsx": "^2.1.1",
     "solid-js": "^1.9.18",

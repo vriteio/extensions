@@ -16,7 +16,7 @@ const View = viewRefs<Views>();
 
 export default defineExtension({
   name: "andesine/pdf",
-  version: "0.1.1",
+  version: "0.2.0",
   displayName: "PDF Export",
   description: "Exports an entry, or a whole collection, as a PDF document.",
   icon: "i-pdf:logo?bg",
@@ -38,6 +38,7 @@ export default defineExtension({
       name: "Exports history",
       icon: "i-tabler:file-type-pdf",
       context: "entry",
+      guests: true,
       view: View.ExportsPage
     }
   ],
@@ -48,6 +49,7 @@ export default defineExtension({
       name: "Export PDF",
       icon: "i-tabler:file-type-pdf",
       context: "entry",
+      guests: true,
       view: View.ExportPanel
     }
   ]

@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 env:
-  ANDESINE_CLI_VERSION: 0.8.0
+  ANDESINE_CLI_VERSION: 0.18.0
 
 jobs:
   check:
