@@ -1,4 +1,4 @@
-package-lock.json
+pnpm-lock.yaml
 .andesine/
 dist/
 fixtures/

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.1.2",
   "license": "MIT",
   "scripts": {
     "build": "andesine extensions build",
@@ -11,7 +12,7 @@
     "lint:fix": "eslint . --fix && prettier --write .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check",
     "check:sync": "tsx scripts/check-sync.ts"
   },
   "engines": {
@@ -27,7 +28,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "26.1.2",
-    "andesine": "0.8.0",
+    "andesine": "0.18.0",
     "eslint": "^10.8.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.9.0",

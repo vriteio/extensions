@@ -20,6 +20,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11.1.2
       # The published site: existing versions, keys, and revocations that changes must keep.
       - name: Fetch the published registry
         run: |
@@ -34,7 +37,7 @@ jobs:
         run: |
           shopt -s nullglob
           for project in extensions/*/*/; do
-            npm ci --ignore-scripts --prefix "$project"
+            pnpm install --frozen-lockfile --ignore-scripts --dir "$project"
           done
       - name: Check the registry
-        run: npx --yes "andesine@${ANDESINE_CLI_VERSION}" extensions registry check --published published
+        run: pnpm dlx "andesine@${ANDESINE_CLI_VERSION}" extensions registry check --published published

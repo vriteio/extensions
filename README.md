@@ -12,22 +12,22 @@ Andesine instances read:
 ## Layout
 
 ```
-extensions/<scope>/<name>/    An extension project, created with `npx andesine extensions init`
+extensions/<scope>/<name>/    An extension project, created with `pnpm dlx andesine extensions init`
   andesine.config.ts          The manifest; `name` must be `<scope>/<name>`
   andesine.keys.json          The backend's public keys and revoked key IDs
   andesine.registry.json      { "publisher": { "name": "…", "url": "https://…" } }
   package.json
-  package-lock.json           Required: CI installs locked dependencies only
+  pnpm-lock.yaml              Required: CI installs locked dependencies with pnpm only
   src/
 registry/revocations.json     Revoked versions (permanent)
 ```
 
 ## Publish a version
 
-1. Develop the extension against a local Andesine stack with `npm run dev` (see the
+1. Develop the extension against a local Andesine stack with `pnpm run dev` (see the
    `andesine` CLI).
 2. Set the backend URL to its HTTPS deployment and add a backend key with
-   `npx andesine extensions keys generate`. Keep the private key on the backend's server; only
+   `pnpm exec andesine extensions keys generate`. Keep the private key on the backend's server; only
    public keys are committed.
 3. Increase `version` in `andesine.config.ts` and open a pull request to the `andesine` branch.
    Every change is reviewed, including changes that keep the permissions.

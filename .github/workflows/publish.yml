@@ -30,6 +30,9 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11.1.2
       - name: Fetch the published registry
         run: |
           if git ls-remote --exit-code origin gh-pages >/dev/null; then
@@ -42,11 +45,11 @@ jobs:
         run: |
           shopt -s nullglob
           for project in extensions/*/*/; do
-            npm ci --ignore-scripts --prefix "$project"
+            pnpm install --frozen-lockfile --ignore-scripts --dir "$project"
           done
       - name: Build the registry
         run: |
-          npx --yes "andesine@${ANDESINE_CLI_VERSION}" extensions registry build \
+          pnpm dlx "andesine@${ANDESINE_CLI_VERSION}" extensions registry build \
             --published published --site-url "$SITE_URL" --commit "$GITHUB_SHA"
           echo "${SITE_URL#https://}" > published/CNAME
           touch published/.nojekyll

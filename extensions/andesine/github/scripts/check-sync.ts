@@ -2,7 +2,7 @@
  * Round trip of the fixture docs through the sync library, without an instance: import each file
  * to server MDX, read it back as the server would, export it, and compare with the expected file.
  * A second import of the exported file must give the same MDX (an unchanged file writes nothing).
- * `npm run check:sync -- --write` updates the expected files after a reviewed change.
+ * `pnpm run check:sync --write` updates the expected files after a reviewed change.
  */
 import { readdir, readFile, mkdir, writeFile } from "node:fs/promises";
 import { join, relative } from "node:path";
