@@ -1,0 +1,125 @@
+{
+  "manifest": {
+    "name": "andesine/github",
+    "version": "0.2.3",
+    "displayName": "GitHub Sync",
+    "description": "Syncs a collection with Markdown or MDX files in a GitHub repository, through a publishing channel.",
+    "icon": "i-github-sync:logo?bg",
+    "apiVersion": 1,
+    "permissions": [
+      "entries",
+      "collections",
+      "versions",
+      "read:publishing",
+      "publishing",
+      "read:restricted_collections"
+    ],
+    "requests": [
+      "https://github.com"
+    ],
+    "backend": {
+      "url": "https://github.extensions.andesine.app",
+      "keys": [
+        {
+          "kid": "key-2026-10-12",
+          "kty": "OKP",
+          "alg": "EdDSA",
+          "crv": "Ed25519",
+          "x": "ZxVaWMo7t4k0vOzQvUu1kWfZBYv64pv0gcb2MxFrj8w"
+        }
+      ]
+    },
+    "webhooks": {
+      "lifecycle": {
+        "events": [
+          "extension.uninstalled"
+        ],
+        "path": "/andesine/webhooks",
+        "channels": []
+      },
+      "publishing": {
+        "events": [
+          "publishing.channel_advanced"
+        ],
+        "path": "/andesine/webhooks",
+        "channels": []
+      }
+    },
+    "elementViews": [],
+    "blockActions": [],
+    "panels": [
+      {
+        "id": "github",
+        "name": "GitHub Sync",
+        "icon": "i-github-sync:github",
+        "side": "right",
+        "context": "collection",
+        "view": "GitHubPanel"
+      }
+    ],
+    "pages": [
+      {
+        "id": "github-setup",
+        "name": "Setup",
+        "icon": "i-lucide:github",
+        "context": "collection",
+        "highlightContext": true,
+        "when": {
+          "publishing": true,
+          "storage": {
+            "key": "mapping:{publishingCollectionID}",
+            "exists": false
+          }
+        },
+        "view": "GitHubSetupPage"
+      },
+      {
+        "id": "github-mapping",
+        "name": "Mapping settings",
+        "icon": "i-lucide:github",
+        "context": "collection",
+        "highlightContext": true,
+        "when": {
+          "storage": {
+            "key": "mapping:{publishingCollectionID}",
+            "exists": true
+          }
+        },
+        "view": "GitHubMappingPage"
+      },
+      {
+        "id": "github-sync",
+        "name": "Sync details",
+        "icon": "i-lucide:refresh-cw",
+        "context": "collection",
+        "parent": "github-mapping",
+        "when": {
+          "storage": {
+            "key": "mapping:{publishingCollectionID}",
+            "exists": true
+          }
+        },
+        "view": "GitHubSyncPage"
+      }
+    ]
+  },
+  "sourceCommit": "66068614ece11fc66c63beef8fc729cfa4e83029",
+  "artifacts": {
+    "frontend": {
+      "url": "https://extensions.andesine.app/extensions/andesine/github/0.2.3/frontend.js",
+      "sha256": "6a0e9f94bcf450e898b04e8244a47d6ef53ac5dbf6aaa6f4e57f14532f1ea3d1",
+      "size": 144088
+    },
+    "styles": {
+      "url": "https://extensions.andesine.app/extensions/andesine/github/0.2.3/styles.css",
+      "sha256": "a5a5af8e2391550cc0745a865d6f74473f96317668649def96b30c5a9b886ed9",
+      "size": 5246
+    },
+    "icons": {
+      "url": "https://extensions.andesine.app/extensions/andesine/github/0.2.3/icons.css",
+      "sha256": "cebf390b62e198a1d2a39a856c810a976fbea671aab4c60c3b60eec08ac7caa1",
+      "size": 4049
+    }
+  },
+  "publishedAt": "2026-12-13T20:12:18.059Z"
+}

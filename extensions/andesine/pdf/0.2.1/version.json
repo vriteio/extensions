@@ -1,0 +1,72 @@
+{
+  "manifest": {
+    "name": "andesine/pdf",
+    "version": "0.2.1",
+    "displayName": "PDF Export",
+    "description": "Exports an entry, or a whole collection, as a PDF document.",
+    "icon": "i-pdf:logo?bg",
+    "apiVersion": 1,
+    "permissions": [
+      "read:entries",
+      "read:collections",
+      "read:publishing",
+      "read:restricted_collections"
+    ],
+    "requests": [],
+    "backend": {
+      "url": "https://pdf.extensions.andesine.app",
+      "keys": [
+        {
+          "kid": "key-2026-11-23",
+          "kty": "OKP",
+          "alg": "EdDSA",
+          "crv": "Ed25519",
+          "x": "b9wlBiWXe-sm2zhC1eKoOQ9YdelHZ7iBzGO2IJMTMK8"
+        }
+      ]
+    },
+    "webhooks": {},
+    "elementViews": [],
+    "blockActions": [],
+    "panels": [
+      {
+        "id": "export",
+        "name": "Export PDF",
+        "icon": "i-tabler:file-type-pdf",
+        "side": "right",
+        "context": "entry",
+        "view": "ExportPanel",
+        "guests": true
+      }
+    ],
+    "pages": [
+      {
+        "id": "exports",
+        "name": "Exports history",
+        "icon": "i-tabler:file-type-pdf",
+        "context": "entry",
+        "view": "ExportsPage",
+        "guests": true
+      }
+    ]
+  },
+  "sourceCommit": "66068614ece11fc66c63beef8fc729cfa4e83029",
+  "artifacts": {
+    "frontend": {
+      "url": "https://extensions.andesine.app/extensions/andesine/pdf/0.2.1/frontend.js",
+      "sha256": "07adda13abcef7e3b8301090f07c39a18517ba17815ad577fbf6a13bbffdf2fd",
+      "size": 130311
+    },
+    "styles": {
+      "url": "https://extensions.andesine.app/extensions/andesine/pdf/0.2.1/styles.css",
+      "sha256": "dd76d358b6f7b20d2c40786e0ec0089d76948f31132c8be1e58e93c0cab8e1ea",
+      "size": 3200
+    },
+    "icons": {
+      "url": "https://extensions.andesine.app/extensions/andesine/pdf/0.2.1/icons.css",
+      "sha256": "c3adb6297b7f8e5d731aed2f5539915f37b7aae60f5476c812991ad50d68a3e6",
+      "size": 1519
+    }
+  },
+  "publishedAt": "2026-12-13T20:12:18.063Z"
+}
