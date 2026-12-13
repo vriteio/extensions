@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ANDESINE_CLI_VERSION: 0.18.0
+  ANDESINE_CLI_VERSION: 0.20.0
   SITE_URL: https://extensions.andesine.app
 
 jobs:
