@@ -75,7 +75,7 @@ const SyncedPanel = (props: SyncedPanelProps) => {
           <Stack gap="small">
             <Text size="sm" tone="muted">
               Sync{" "}
-              <Text weight="medium" class="text-gray-900">
+              <Text weight="medium" class="text-base-900">
                 {sync.name() ?? "this collection"}
               </Text>{" "}
               with Markdown or MDX files in a GitHub repository.

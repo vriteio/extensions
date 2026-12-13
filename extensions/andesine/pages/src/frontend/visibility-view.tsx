@@ -19,7 +19,7 @@ const AUDIENCES = {
   agents: { icon: "i-lucide:bot", label: "Agents only" }
 };
 // As the editor's fragments: a gray line to the end of the header, and one below the content.
-const LINE_CLASS = "h-px rounded-full bg-gray-200";
+const LINE_CLASS = "h-px rounded-full bg-base-200";
 
 /**
  * `<Visibility for>`: content only on the web page, or only in the Markdown for agents. As on the
@@ -33,8 +33,8 @@ export const VisibilityView = (props: ElementTemplateProps<VisibilityProps>) => 
     <Stack gap="none" class={clsx("my-2", props.dragged && "opacity-50")}>
       <BlockArea block={props.key} draggable menu selectable>
         <Stack direction="row" gap="small" align="center" class={clsx("h-9", DRAG_CLASS)}>
-          <Icon name={audience().icon} class="h-4.5 w-4.5 shrink-0 text-gray-300" />
-          <Text size="sm" weight="medium" class="mr-1 shrink-0 text-gray-500">
+          <Icon name={audience().icon} class="h-4.5 w-4.5 shrink-0 text-base-300" />
+          <Text size="sm" weight="medium" class="mr-1 shrink-0 text-base-500">
             {audience().label}
           </Text>
           <Box padding="none" class={clsx(LINE_CLASS, "flex-1")} />

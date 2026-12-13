@@ -62,21 +62,21 @@ const SiteOverview = (props: SiteOverviewProps) => {
       <Section title="Site">
         <Setting label="Collection" description="The site shows its published content">
           <Show when={!name.loading} fallback={<Skeleton class="h-6 w-32" />}>
-            <Text size="base" weight="medium" class="text-gray-900">
+            <Text size="base" weight="medium" class="text-base-900">
               {name() ?? ""}
             </Text>
           </Show>
         </Setting>
         <Setting label="Source" description="The channel that the site shows">
           <Show when={!channels.loading} fallback={<Skeleton class="h-6 w-24" />}>
-            <Text size="base" weight="medium" class="text-gray-900">
+            <Text size="base" weight="medium" class="text-base-900">
               {channelName()}
             </Text>
           </Show>
         </Setting>
         <Setting label="Address" description="The primary custom domain, if it has one">
           <Stack direction="row" gap="medium" align="center">
-            <Text size="base" weight="medium" class="text-gray-900">
+            <Text size="base" weight="medium" class="text-base-900">
               {props.site().url.replace(/^https?:\/\//, "")}
             </Text>
             <IconButton
@@ -97,7 +97,7 @@ const SiteOverview = (props: SiteOverviewProps) => {
       <Section title="Advanced">
         <Setting label="Template" description="The Andesine Pages version that builds the site">
           <Stack direction="row" gap="medium" align="center">
-            <Text size="base" weight="medium" class="text-gray-900">
+            <Text size="base" weight="medium" class="text-base-900">
               {props.site().templateVersion}
             </Text>
             <Show when={summary().canManage && isOutdated()}>

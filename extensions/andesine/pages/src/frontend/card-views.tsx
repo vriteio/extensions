@@ -47,15 +47,15 @@ export const CardView = (props: ElementTemplateProps<CardProps>) => (
     </Show>
     <BlockArea block={props.key} draggable menu selectable marksSelection droppable>
       <Stack direction="row" gap="small" align="center" class={DRAG_CLASS}>
-        <Text size="base" weight="semibold" class="leading-7 text-gray-900">
+        <Text size="base" weight="semibold" class="leading-7 text-base-900">
           {props.props.title || "Title"}
         </Text>
         <Show when={props.props.href}>
-          <Icon name="i-lucide:arrow-right" size="small" class="text-gray-400" />
+          <Icon name="i-lucide:arrow-right" size="small" class="text-base-400" />
         </Show>
       </Stack>
     </BlockArea>
-    <Box padding="none" class="text-sm text-gray-500">
+    <Box padding="none" class="text-sm text-base-500">
       <ContentSlot placeholder="Card text" contentClass="[&>p]:m-0" />
     </Box>
     <Show when={props.blockSelected || props.dropTarget}>
@@ -82,7 +82,7 @@ export const CardGridView = (props: ElementTemplateProps<Record<string, never>>)
             variant="ghost"
             class={clsx(
               "relative flex min-h-20 w-full items-center justify-center gap-2 rounded-xl border border-dashed",
-              props.dropTarget ? "border-primary text-gray-700" : "border-gray-300 text-gray-500",
+              props.dropTarget ? "border-primary text-base-700" : "border-base-300 text-base-500",
               isEmpty() && "col-span-full"
             )}
             onClick={() =>

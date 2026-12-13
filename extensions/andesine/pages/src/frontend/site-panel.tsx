@@ -193,7 +193,7 @@ const SitePanelContent = (props: SitePanelContentProps) => {
         <Stack gap="small">
           <Text size="sm" tone="muted">
             Publish{" "}
-            <Text weight="medium" class="text-gray-900">
+            <Text weight="medium" class="text-base-900">
               {name() ?? "this collection"}
             </Text>{" "}
             as a documentation site.

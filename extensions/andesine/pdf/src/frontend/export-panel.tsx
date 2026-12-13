@@ -54,7 +54,7 @@ const LatestExport = (props: LatestExportProps) => {
       >
         <Show
           when={props.job.state === "failed"}
-          fallback={<Icon name={icon()} class="text-gray-400" />}
+          fallback={<Icon name={icon()} class="text-base-400" />}
         >
           <Icon name={icon()} tone="danger" />
         </Show>

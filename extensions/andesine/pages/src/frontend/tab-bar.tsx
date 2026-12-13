@@ -29,14 +29,14 @@ interface TabBarProps {
 // code. Outlines are pseudo-elements, since the button's focus style removes outlines.
 const TRIGGER_CLASSES = {
   content: "rounded-md px-2 py-0.5 text-sm font-normal",
-  code: "h-full rounded-none px-1.5 font-mono text-xs font-normal after:pointer-events-none after:absolute after:inset-x-1.5 after:bottom-0 after:h-px after:bg-gray-400 after:opacity-0 after:transition-opacity after:duration-200 after:content-empty hover:after:opacity-100 focus-visible:after:opacity-100"
+  code: "h-full rounded-none px-1.5 font-mono text-xs font-normal after:pointer-events-none after:absolute after:inset-x-1.5 after:bottom-0 after:h-px after:bg-base-400 after:opacity-0 after:transition-opacity after:duration-200 after:content-empty hover:after:opacity-100 focus-visible:after:opacity-100"
 };
 // Code tabs' gradient text, for the selected tab and a block-selected one.
 const GRADIENT_TEXT_CLASS =
   "bg-gradient-to-tr bg-[length:125%_auto] bg-clip-text text-transparent hover:bg-transparent focus-visible:bg-transparent";
 const SELECTED_CLASSES = {
   content:
-    "bg-white text-gray-700 shadow-md hover:bg-white focus-visible:bg-white after:pointer-events-none after:absolute after:-inset-px after:rounded-[7px] after:border after:border-gray-200 after:content-empty",
+    "bg-base-0 text-base-700 shadow-md hover:bg-base-0 focus-visible:bg-base-0 after:pointer-events-none after:absolute after:-inset-px after:rounded-[7px] after:border after:border-base-200 after:content-empty",
   // Gradient text, and the site's indicator on the header's bottom line in place of the hover line.
   code: "after:hidden before:pointer-events-none before:absolute before:inset-x-0 before:bottom-[-0.5px] before:h-0.5 before:rounded-full before:bg-gradient-to-r before:content-empty"
 };
@@ -62,7 +62,7 @@ const DROP_CLASSES = {
 const SCROLLBAR_CLASS =
   "[&::-webkit-scrollbar]:bg-transparent [&::-webkit-scrollbar-thumb]:border-transparent [&::-webkit-scrollbar-thumb]:bg-clip-padding";
 const UNSELECTED_CLASS =
-  "text-gray-500 hover:bg-transparent hover:text-gray-700 focus-visible:bg-transparent focus-visible:text-gray-700";
+  "text-base-500 hover:bg-transparent hover:text-base-700 focus-visible:bg-transparent focus-visible:text-base-700";
 
 /** The header of the site's tab cards, with a button after the tabs that adds one. */
 const TabBar = (props: TabBarProps) => (
@@ -70,9 +70,9 @@ const TabBar = (props: TabBarProps) => (
     direction="row"
     gap="small"
     class={clsx(
-      "relative after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-gray-200 after:content-empty",
+      "relative after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-base-200 after:content-empty",
       // Content tabs grow by a scrollbar's height, so it keeps their padding.
-      props.variant === "content" ? "min-h-9 bg-gray-100" : "h-9 pl-1.5 pr-1"
+      props.variant === "content" ? "min-h-9 bg-base-100" : "h-9 pl-1.5 pr-1"
     )}
   >
     {/*
@@ -85,11 +85,11 @@ const TabBar = (props: TabBarProps) => (
       gap="small"
       align="center"
       class={clsx(
-        "relative z-1 min-w-0 flex-1 self-stretch overflow-x-auto text-gray-500",
+        "relative z-1 min-w-0 flex-1 self-stretch overflow-x-auto text-base-500",
         SCROLLBAR_CLASS,
         // The content header is gray, so its scrollbar thumb is darker.
         props.variant === "content"
-          ? "px-1 py-1.5 [&::-webkit-scrollbar-thumb]:bg-gray-200"
+          ? "px-1 py-1.5 [&::-webkit-scrollbar-thumb]:bg-base-200"
           : "-mb-px pb-px"
       )}
     >

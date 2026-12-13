@@ -69,7 +69,7 @@ const RecordValue = (props: RecordValueProps) => (
     direction="row"
     gap="none"
     align="start"
-    class="-mx-1 rounded-md px-1 @hover:bg-gradient-to-r @hover:from-gray-500/5 @hover:to-transparent"
+    class="-mx-1 rounded-md px-1 @hover:bg-gradient-to-r @hover:from-base-500/5 @hover:to-transparent"
   >
     <Text class="min-w-0 flex-1 font-mono text-xs leading-6 [overflow-wrap:anywhere]">
       {props.value}
@@ -79,7 +79,7 @@ const RecordValue = (props: RecordValueProps) => (
       icon="i-lucide:copy"
       label={`Copy ${props.label}`}
       size="small"
-      class="mt-0.5 rounded-md p-[3px] text-gray-500 @hover:bg-gray-200 focus-visible:bg-gray-200 [&_div]:h-3.5 [&_div]:w-3.5"
+      class="mt-0.5 rounded-md p-[3px] text-base-500 @hover:bg-base-200 focus-visible:bg-base-200 [&_div]:h-3.5 [&_div]:w-3.5"
       onClick={() => copyText(props.value)}
     />
   </Stack>
@@ -202,7 +202,7 @@ const DomainItem = (props: DomainItemProps) => {
             />
           }
         >
-          <Spinner class="m-1 h-5 w-5 text-gray-400" />
+          <Spinner class="m-1 h-5 w-5 text-base-400" />
         </Show>
       </Show>
       <ItemDetails open={isWaiting()}>

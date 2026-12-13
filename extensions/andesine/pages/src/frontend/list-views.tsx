@@ -68,9 +68,9 @@ const TreeRow = (props: TreeRowProps) => (
       >
         <Icon
           name={props.icon}
-          class={clsx("h-6 w-6", props.selected ? "bg-gradient-to-tr" : "text-gray-400")}
+          class={clsx("h-6 w-6", props.selected ? "bg-gradient-to-tr" : "text-base-400")}
         />
-        <Text size="base" weight="medium" class="line-clamp-1 min-w-0 leading-7 text-gray-700">
+        <Text size="base" weight="medium" class="line-clamp-1 min-w-0 leading-7 text-base-700">
           {props.name}
         </Text>
         {props.children}
@@ -148,15 +148,15 @@ export const StepsView = (props: ElementTemplateProps<Record<string, never>>) =>
                     <Box padding="none" class={clsx("absolute inset-y-0 left-0 w-7", DRAG_CLASS)}>
                       <Box
                         padding="none"
-                        class="flex h-7 w-7 items-center justify-center rounded-lg bg-white shadow-md shadow-gray-200 outline outline-1 -outline-offset-1 outline-gray-200"
+                        class="flex h-7 w-7 items-center justify-center rounded-lg bg-base-0 shadow-md shadow-gray-200 dark:shadow-black/40 outline outline-1 -outline-offset-1 outline-base-200"
                       >
-                        <Text size="sm" weight="medium" class="text-gray-700">
+                        <Text size="sm" weight="medium" class="text-base-700">
                           {step.index + 1}
                         </Text>
                       </Box>
                       <Box
                         padding="none"
-                        class="absolute bottom-0 left-3.5 top-9 w-px rounded-full bg-gray-200"
+                        class="absolute bottom-0 left-3.5 top-9 w-px rounded-full bg-base-200"
                       />
                     </Box>
                   </BlockArea>
@@ -164,7 +164,7 @@ export const StepsView = (props: ElementTemplateProps<Record<string, never>>) =>
                     <Text
                       size="base"
                       weight="semibold"
-                      class={clsx("mt-0.5 block leading-7 text-gray-900", DRAG_CLASS)}
+                      class={clsx("mt-0.5 block leading-7 text-base-900", DRAG_CLASS)}
                     >
                       {step.props.title || "Step"}
                     </Text>
@@ -221,7 +221,7 @@ export const StepsView = (props: ElementTemplateProps<Record<string, never>>) =>
  * items: the tree's below its rows, and a folder's after its name, shown on hover.
  */
 export const FileTreeView = (props: ElementTemplateProps<Record<string, never>>) => (
-  <Stack gap="none" class="my-2 font-medium text-gray-700">
+  <Stack gap="none" class="my-2 font-medium text-base-700">
     <ContentSlot contentClass="flex flex-col" placeholder="Add files and folders with +">
       <Element<NameProps> tag="Folder">
         {(folder) => (
@@ -237,14 +237,14 @@ export const FileTreeView = (props: ElementTemplateProps<Record<string, never>>)
                 dropTarget={folder.dropTarget}
               >
                 {/* Smaller than the row; the row centers it. */}
-                <AddTreeItemMenu class="rounded-md p-0.5 text-gray-400 opacity-0 group-hover:opacity-100 focus-visible:opacity-100 [[aria-expanded=true]_&]:opacity-100 [&_div]:h-4 [&_div]:w-4" />
+                <AddTreeItemMenu class="rounded-md p-0.5 text-base-400 opacity-0 group-hover:opacity-100 focus-visible:opacity-100 [[aria-expanded=true]_&]:opacity-100 [&_div]:h-4 [&_div]:w-4" />
               </TreeRow>
               {/* Like the site, an empty folder has no guide line or content. */}
               <Show when={folder.children.some((child) => child.type === "element")}>
                 <Stack direction="row" gap="none">
                   {/* Like the site: a 14px column with the guide line at its end. */}
                   <Box padding="none" class="flex min-w-3.5 shrink-0 justify-end pl-0.5">
-                    <Box padding="none" class="h-full w-px rounded-full bg-gray-300" />
+                    <Box padding="none" class="h-full w-px rounded-full bg-base-300" />
                   </Box>
                   <Stack gap="none" class="min-w-0 flex-1">
                     <ContentSlot contentClass="flex flex-col" />
@@ -273,7 +273,7 @@ export const FileTreeView = (props: ElementTemplateProps<Record<string, never>>)
       <Box padding="none" class="mt-px self-start">
         <AddTreeItemMenu
           class={clsx(
-            "text-gray-400",
+            "text-base-400",
             props.dropTarget && "outline-dashed outline-1 outline-primary"
           )}
         />

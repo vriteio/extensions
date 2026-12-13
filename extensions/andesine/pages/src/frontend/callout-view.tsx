@@ -18,7 +18,7 @@ interface CalloutProps {
 
 // The template's icons and colours by type.
 const ICONS = {
-  note: { name: "i-lucide:info", class: "text-gray-500" },
+  note: { name: "i-lucide:info", class: "text-base-500" },
   tip: { name: "i-lucide:lightbulb", class: "bg-gradient-to-tr" },
   warning: { name: "i-lucide:triangle-alert", class: "text-amber-500" },
   danger: { name: "i-lucide:octagon-alert", class: "text-red-500" }
@@ -46,7 +46,7 @@ export const CalloutView = (props: ElementTemplateProps<CalloutProps>) => {
               <Text
                 size="base"
                 weight="semibold"
-                class={clsx("leading-7 text-gray-900", DRAG_CLASS)}
+                class={clsx("leading-7 text-base-900", DRAG_CLASS)}
               >
                 {title()}
               </Text>

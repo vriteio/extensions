@@ -62,7 +62,7 @@ const CreateSite = (props: CreateSiteProps) => {
     <>
       <Section title="Site">
         <Setting label="Collection" description="The site shows its published content">
-          <Text size="base" weight="medium" class="text-gray-900">
+          <Text size="base" weight="medium" class="text-base-900">
             {props.name ?? ""}
           </Text>
         </Setting>

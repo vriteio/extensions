@@ -88,7 +88,7 @@ const ConnectionSection = (props: ConnectionSectionProps) => {
             description="The connected GitHub account; disconnecting it removes every mapping"
           >
             <Stack direction="row" gap="medium" align="center">
-              <Text size="base" weight="medium" class="text-gray-900">
+              <Text size="base" weight="medium" class="text-base-900">
                 {connection().account}
               </Text>
               <Show when={status().canManage}>
@@ -132,7 +132,7 @@ const SyncSettings = (props: SyncSettingsProps) => {
       <Section title="Collection">
         <Setting label="Collection" description="Its entries and the collections in it sync">
           <Show when={!sync.name.loading} fallback={<Skeleton class="h-6 w-32" />}>
-            <Text size="base" weight="medium" class="text-gray-900">
+            <Text size="base" weight="medium" class="text-base-900">
               {sync.name() ?? ""}
             </Text>
           </Show>

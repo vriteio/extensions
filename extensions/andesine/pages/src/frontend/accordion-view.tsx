@@ -38,25 +38,25 @@ export const AccordionView = (props: ElementTemplateProps<AccordionProps>) => {
         <Button
           variant="ghost"
           class={clsx(
-            "flex min-h-9 w-full items-center justify-between gap-2 rounded-none px-4 py-1.5 hover:bg-gray-100 focus-visible:bg-gray-100 active:cursor-grabbing",
-            open() && "bg-gray-100"
+            "flex min-h-9 w-full items-center justify-between gap-2 rounded-none px-4 py-1.5 hover:bg-base-100 dark:hover:bg-base-150 focus-visible:bg-base-100 dark:focus-visible:bg-base-150 active:cursor-grabbing",
+            open() && "bg-base-100 dark:bg-base-150"
           )}
           onClick={() => setOpen(!open())}
         >
-          <Text size="base" weight="semibold" class="text-start leading-7 text-gray-900">
+          <Text size="base" weight="semibold" class="text-start leading-7 text-base-900">
             {props.props.title || "Details"}
           </Text>
           <Icon
             name="i-lucide:chevron-right"
             class={clsx(
-              "h-4.5! w-4.5! text-gray-400 transition-transform duration-200",
+              "h-4.5! w-4.5! text-base-400 transition-transform duration-200",
               open() && "rotate-90"
             )}
           />
         </Button>
       </BlockArea>
       <Show when={open()}>
-        <Box padding="none" class="rounded-none border-t border-gray-200">
+        <Box padding="none" class="rounded-none border-t border-base-200">
           {/* The padding is the slot's, so it counts as content for the drag handle. */}
           <ContentSlot
             controls

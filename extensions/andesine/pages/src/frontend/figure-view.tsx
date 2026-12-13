@@ -27,8 +27,8 @@ export const FigureView = (props: ElementTemplateProps<FigureProps>) => {
       class={clsx(
         "relative my-2 before:pointer-events-none before:absolute before:-inset-x-2 before:-inset-y-1 before:rounded-lg before:border before:border-dashed before:content-empty",
         hasCursor()
-          ? "before:border-gray-300"
-          : "before:border-transparent hover:before:border-gray-300",
+          ? "before:border-base-300"
+          : "before:border-transparent hover:before:border-base-300",
         props.dragged && "opacity-50"
       )}
     >
