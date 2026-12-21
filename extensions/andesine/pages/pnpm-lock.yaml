@@ -28,8 +28,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.13.0(jiti@2.7.0))
       andesine:
-        specifier: 0.20.0
-        version: 0.20.0(@orpc/contract@1.15.6)(@orpc/server@1.15.6(crossws@0.4.15(srvx@1.0.5)))(@oxc-project/types@0.153.0)(cac@7.1.1)(crossws@0.4.15(srvx@1.0.5))(solid-js@1.9.18)(srvx@1.0.5)(vite@8.3.4(jiti@2.7.0)(yaml@2.9.0))
+        specifier: 0.22.0
+        version: 0.22.0(@orpc/contract@1.15.6)(@orpc/server@1.15.6(crossws@0.4.15(srvx@1.0.5)))(@oxc-project/types@0.153.0)(cac@7.1.1)(crossws@0.4.15(srvx@1.0.5))(solid-js@1.9.18)(srvx@1.0.5)(vite@8.3.4(jiti@2.7.0)(yaml@2.9.0))
       eslint:
         specifier: ^10.8.0
         version: 10.13.0(jiti@2.7.0)
@@ -51,8 +51,8 @@ importers:
 
 packages:
 
-  '@andesine/converters@0.11.0':
-    resolution: {integrity: sha512-UEuzagKNzndLezdbcHtE0k06iA8SQXTk+rr07kHdnv7QdwSas2SSkt4/giA7qG0V3sULI97pQBAtwswWhygbYQ==}
+  '@andesine/converters@0.12.0':
+    resolution: {integrity: sha512-Ji5sXhrEJSKEd0x/nV2j3sTGFJ8P900Pge+NUQDG8BiiaRXAwWiaI2SxaWrHDyr4TNpLqwKeR58QVq/9TzN3rg==}
     engines: {node: '>=22'}
 
   '@andesine/extensions@0.13.0':
@@ -62,8 +62,8 @@ packages:
       solid-js: ^1.9.18
       zod: ^4.6.7
 
-  '@andesine/sdk@0.17.0':
-    resolution: {integrity: sha512-iL+HGKpO/ystTyF2SCwRLrYEkISnMkjrVqh8BeWs0skVjY8sH2g+we/NP3syQlGxl4wrhwSgzlVhX0XSpdUaeA==}
+  '@andesine/sdk@0.18.0':
+    resolution: {integrity: sha512-/Ph9Q0PcLme6mMPnCKTXSgHCUoyxviU+yIl+EbK0r6H/99aL5RS4y9P5GIyFMA3Tj0ElasNBVsIjxdhqFpsAsQ==}
     engines: {node: '>=22'}
 
   '@andesine/sdk@0.8.0':
@@ -908,8 +908,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  andesine@0.20.0:
-    resolution: {integrity: sha512-gj8OEGrvfJxvHtkfY4VoYApxDIbTaSyUF0/kT7vFV+8OcBEf8zW59aGp13cAkhfdOAFiP6qbmI8HNVdL7H2WAQ==}
+  andesine@0.22.0:
+    resolution: {integrity: sha512-/3yvcvDOYN6LAZ2kCKJX2pe3c0KSlpaxzlbZTrdfDOhirU5HSamqnMQJ7ooDp4j5KzYokm9+QY5N/JMeHSO/3A==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -2327,7 +2327,7 @@ packages:
 
 snapshots:
 
-  '@andesine/converters@0.11.0':
+  '@andesine/converters@0.12.0':
     dependencies:
       '@markdoc/markdoc': 0.5.10(@types/react@19.3.3)
       '@types/hast': 3.0.5
@@ -2352,7 +2352,7 @@ snapshots:
       solid-js: 1.9.18
       zod: 4.6.7
 
-  '@andesine/sdk@0.17.0':
+  '@andesine/sdk@0.18.0':
     dependencies:
       '@orpc/standard-server': 1.14.14
       openapi-fetch: 0.17.0
@@ -3296,10 +3296,10 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  andesine@0.20.0(@orpc/contract@1.15.6)(@orpc/server@1.15.6(crossws@0.4.15(srvx@1.0.5)))(@oxc-project/types@0.153.0)(cac@7.1.1)(crossws@0.4.15(srvx@1.0.5))(solid-js@1.9.18)(srvx@1.0.5)(vite@8.3.4(jiti@2.7.0)(yaml@2.9.0)):
+  andesine@0.22.0(@orpc/contract@1.15.6)(@orpc/server@1.15.6(crossws@0.4.15(srvx@1.0.5)))(@oxc-project/types@0.153.0)(cac@7.1.1)(crossws@0.4.15(srvx@1.0.5))(solid-js@1.9.18)(srvx@1.0.5)(vite@8.3.4(jiti@2.7.0)(yaml@2.9.0)):
     dependencies:
-      '@andesine/converters': 0.11.0
-      '@andesine/sdk': 0.17.0
+      '@andesine/converters': 0.12.0
+      '@andesine/sdk': 0.18.0
       '@babel/core': 7.29.7
       '@clack/prompts': 1.7.0
       '@commander-js/extra-typings': 15.0.0(commander@15.0.0)
