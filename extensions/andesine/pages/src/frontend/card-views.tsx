@@ -19,6 +19,8 @@ interface CardProps {
   href?: string;
 }
 
+// As the app's check of `Icon` names: it stops the whole extension on an invalid one.
+const ICON_PATTERN = /^(?=.{1,120}$)i-[a-z\d]+(?:-[a-z\d]+)*:[a-z\d]+(?:-[a-z\d]+)*$/;
 // The place a dropped card takes: a dashed outline over the card's border.
 const DROP_CLASS =
   "pointer-events-none absolute -inset-px rounded-xl border border-dashed border-primary";
@@ -36,7 +38,7 @@ export const CardView = (props: ElementTemplateProps<CardProps>) => (
       props.dragged && "opacity-50"
     )}
   >
-    <Show when={props.props.icon}>
+    <Show when={ICON_PATTERN.test(props.props.icon ?? "") && props.props.icon}>
       {(icon) => (
         <BlockArea block={props.key} draggable menu selectable marksSelection droppable>
           <Box padding="none" class={clsx("self-start", DRAG_CLASS)}>
