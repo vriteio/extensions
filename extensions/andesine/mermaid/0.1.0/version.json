@@ -1,0 +1,55 @@
+{
+  "manifest": {
+    "name": "andesine/mermaid",
+    "version": "0.1.0",
+    "displayName": "Mermaid",
+    "description": "Draws Mermaid diagrams, such as flowcharts and sequence diagrams, in the editor.",
+    "icon": "i-mermaid:logo?bg",
+    "apiVersion": 1,
+    "permissions": [],
+    "requests": [],
+    "webhooks": {},
+    "elementViews": [
+      {
+        "id": "mermaid",
+        "name": "Mermaid diagram",
+        "description": "A diagram drawn from Mermaid code",
+        "icon": "i-lucide:workflow",
+        "element": "Mermaid",
+        "view": "MermaidView",
+        "content": true,
+        "structure": [
+          {
+            "block": "codeBlock",
+            "attrs": {
+              "language": "mermaid"
+            }
+          }
+        ],
+        "children": []
+      }
+    ],
+    "blockActions": [],
+    "panels": [],
+    "pages": []
+  },
+  "sourceCommit": "36f5b66b77ecf617137421a8258864ea3dd5fb8f",
+  "artifacts": {
+    "frontend": {
+      "url": "https://extensions.andesine.app/extensions/andesine/mermaid/0.1.0/frontend.js",
+      "sha256": "31afc62b805595ced8685aa746b67fffe8e3c031d0553f27752cc4a2e0e0f2c5",
+      "size": 793602
+    },
+    "styles": {
+      "url": "https://extensions.andesine.app/extensions/andesine/mermaid/0.1.0/styles.css",
+      "sha256": "6b908dc64705eea351d9d0b6831a184c508ec47a8ecc5827819da3dc22af642d",
+      "size": 2814
+    },
+    "icons": {
+      "url": "https://extensions.andesine.app/extensions/andesine/mermaid/0.1.0/icons.css",
+      "sha256": "fb07812f2fc8e6da9f2610336a4f3024bfc3caf22178512cf6d18f3d6a2f4057",
+      "size": 1630
+    }
+  },
+  "publishedAt": "2026-12-31T12:08:58.062Z"
+}
