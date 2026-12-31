@@ -29,7 +29,7 @@ const elementView = (id: string, element: string, view: ViewRef<ElementViewProps
 
 export default defineExtension({
   name: "andesine/pages",
-  version: "0.1.13",
+  version: "0.1.14",
   displayName: "Andesine Pages",
   description:
     "Hosts documentation sites for collections, and edits the content components of Andesine Pages sites.",
@@ -145,7 +145,7 @@ export default defineExtension({
       name: "Card grid",
       description: "Cards side by side",
       icon: "i-lucide:layout-grid",
-      accepts: { elements: ["Card"] }
+      structure: [{ element: "Card", repeat: true }]
     },
     {
       ...elementView("accordion", "Accordion", View.AccordionView),
@@ -185,7 +185,7 @@ export default defineExtension({
       name: "Steps",
       description: "Numbered steps with titles",
       icon: "i-lucide:list-ordered",
-      accepts: { elements: ["Step"] },
+      structure: [{ element: "Step", repeat: true }],
       children: [
         {
           element: "Step",
@@ -250,7 +250,7 @@ export default defineExtension({
       name: "Tabs",
       description: "Content in tabs",
       icon: "i-lucide:panels-top-left",
-      accepts: { elements: ["Tab"] },
+      structure: [{ element: "Tab", repeat: true }],
       props: [
         {
           name: "syncKey",
@@ -283,7 +283,7 @@ export default defineExtension({
       name: "Code group",
       description: "Code blocks shown as tabs",
       icon: "i-lucide:code",
-      accepts: { blocks: ["codeBlock"] }
+      structure: [{ block: "codeBlock", repeat: true }]
     },
     {
       ...elementView("visibility", "Visibility", View.VisibilityView),

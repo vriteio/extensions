@@ -1,0 +1,36 @@
+{
+  "name": "andesine-mermaid",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.1.2",
+  "license": "MIT",
+  "scripts": {
+    "build": "andesine extensions build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix && prettier --write .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@andesine/extensions": "0.14.0",
+    "clsx": "^2.1.1",
+    "pele": "1.13.0",
+    "solid-js": "^1.9.18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "andesine": "0.27.0",
+    "eslint": "^10.8.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.9.0",
+    "prettier": "^3.9.6",
+    "typescript": "6.0.3",
+    "typescript-eslint": "^8.66.0"
+  }
+}

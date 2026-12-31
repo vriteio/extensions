@@ -16,7 +16,7 @@ const View = viewRefs<Views>();
 
 export default defineExtension({
   name: "andesine/pdf",
-  version: "0.2.1",
+  version: "0.2.2",
   displayName: "PDF Export",
   description: "Exports an entry, or a whole collection, as a PDF document.",
   icon: "i-pdf:logo?bg",
